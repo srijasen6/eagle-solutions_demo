@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --white: #FFFFFF;
+  --off-white: #F8FAFC;
+  --grey-50: #F1F5F9;
+  --grey-100: #E2E8F0;
+  --grey-200: #CBD5E1;
+  --grey-400: #94A3B8;
+  --grey-500: #64748B;
+  --grey-600: #475569;
+  --grey-700: #334155;
+  --grey-800: #1E293B;
+  --navy: #1E3A5F;
+  --navy-dark: #152A45;
+  --blue: #2563EB;
+  --blue-light: #3B82F6;
+  --orange: #E85D26;
+  --orange-light: #F97316;
+  --orange-dim: rgba(232, 93, 38, 0.1);
+  --blue-dim: rgba(37, 99, 235, 0.08);
+  --shadow-sm: 0 1px 3px rgba(30, 58, 95, 0.06);
+  --shadow-md: 0 4px 20px rgba(30, 58, 95, 0.08);
+  --shadow-lg: 0 12px 40px rgba(30, 58, 95, 0.12);
+  --radius: 8px;
+  --radius-lg: 12px;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--white);
+  color: var(--grey-700);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--grey-50); }
+::-webkit-scrollbar-thumb { background: var(--grey-200); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--grey-400); }
+
+img { max-width: 100%; display: block; }
